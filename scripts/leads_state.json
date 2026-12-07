@@ -71,12 +71,6 @@
   "source": "arbeitsagentur",
   "title": "Fund Accountant Real Assets (m/w/d) - befristete Elternzeitvertretung"
  },
- "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003947632-S": {
-  "company": "HANSAINVEST -Hanseatische Investment-GmbH",
-  "first_seen": "2026-12-03",
-  "source": "arbeitsagentur",
-  "title": "Fund Accountant Real Assets (m/w/d)"
- },
  "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004051943-S": {
   "company": "luxsearch®",
   "first_seen": "2026-11-23",
@@ -88,6 +82,12 @@
   "first_seen": "2026-11-28",
   "source": "arbeitsagentur",
   "title": "Kaufmännischer Mitarbeiter (m/w/d) / Expert Fund Operations (m/w/d) / Bereich Bank"
+ },
+ "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004117968-S": {
+  "company": "Michael Page Zeitarbeit GmbH Banking",
+  "first_seen": "2026-12-07",
+  "source": "arbeitsagentur",
+  "title": "Fondsbuchhalter (m/w/d)"
  },
  "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5001697878-S": {
   "company": "BayernInvest Kapitalverwaltungsgesellschaft mbH",
@@ -119,23 +119,35 @@
   "source": "arbeitsagentur",
   "title": "Teamleitung (m/w/d) Fund Accounting Real Assets"
  },
+ "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5019067833-S": {
+  "company": "DIS AG Germany",
+  "first_seen": "2026-12-07",
+  "source": "arbeitsagentur",
+  "title": "Sachbearbeiter Fondsbuchhaltung (m/w/d)"
+ },
+ "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5019073032-S": {
+  "company": "HANSAINVEST",
+  "first_seen": "2026-12-07",
+  "source": "arbeitsagentur",
+  "title": "Fund Accountant Real Assets (m/w/d)"
+ },
  "https://www.arbeitsagentur.de/jobsuche/jobdetail/12560-BLMJ5E2EOVR2NN94-S": {
   "company": "Bankpower GmbH",
   "first_seen": "2026-11-29",
   "source": "arbeitsagentur",
   "title": "Senior Fund Operations & Product Manager (m/w/d)"
  },
- "https://www.arbeitsagentur.de/jobsuche/jobdetail/12633-ad2ac2a1_JB5257946-S": {
-  "company": "DIS AG Niederlassung Düsseldorf",
-  "first_seen": "2026-11-26",
-  "source": "arbeitsagentur",
-  "title": "Sachbearbeiter Fondsbuchhaltung (m/w/d)"
- },
- "https://www.arbeitsagentur.de/jobsuche/jobdetail/13643-3L_625773-S": {
+ "https://www.arbeitsagentur.de/jobsuche/jobdetail/13643-627402LS-S": {
   "company": "Michael Page GmbH",
-  "first_seen": "2026-11-25",
+  "first_seen": "2026-12-07",
   "source": "arbeitsagentur",
-  "title": "Fondsbuchhalter (m/w/d)"
+  "title": "Mitarbeiter Fondsbuchhaltung (m/w/d)"
+ },
+ "https://www.arbeitsagentur.de/jobsuche/jobdetail/13643-627412LS-S": {
+  "company": "Michael Page GmbH",
+  "first_seen": "2026-12-07",
+  "source": "arbeitsagentur",
+  "title": "Fondsbuchhaltung (m/w/d)"
  },
  "https://www.arbeitsagentur.de/jobsuche/jobdetail/20087-iuTorGnY-S": {
   "company": "Investitions- und Förderbank Niedersachsen - NBank",
